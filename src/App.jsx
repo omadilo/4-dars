@@ -76,7 +76,7 @@ function App() {
                   onClick={() => handleDeleteUser(user.id)}
                   className="showDalte"
                 >
-                  Delete
+                  Deletee
                 </button>
               </td>
             </tr>
