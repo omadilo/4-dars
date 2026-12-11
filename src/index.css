@@ -1,0 +1,249 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f2f4f8;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+table {
+  border-collapse: collapse;
+  background: #fff;
+}
+
+thead th {
+  background: #2d3748;
+  color: #fff;
+  padding: 14px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  border: 1px solid #4a5568;
+  text-align: center;
+}
+
+td {
+  padding: 12px 16px;
+  font-size: 14px;
+  color: #333;
+  border: 1px solid #d0d5dd;
+  text-align: center;
+}
+
+tbody tr:hover td {
+  background: #eef3ff;
+}
+
+/* Image joyi 60x60 */
+.image-cell {
+  width: 60px;
+  padding: 6px;
+}
+
+.image-box {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto;
+  border: 1px dashed #cbd2dc;
+  border-radius: 8px;
+  background: #f2f4f8;
+  overflow: hidden;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Jadval tugmalari */
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 18px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.showEdit {
+  background: #22b35e;
+}
+
+.showDalte {
+  background: #ff2d2d;
+}
+
+/* ================= MODAL OYNASI ================= */
+.my-modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(15, 23, 42, 0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  padding: 16px;
+}
+
+.my-modal-box {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+  animation: modalPop 0.2s ease-out;
+}
+
+@keyframes modalPop {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.my-modal-header {
+  background: #2d3748;
+  color: #ffffff;
+  padding: 14px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.my-modal-header h3 {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.my-modal-close {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  font-size: 15px;
+  line-height: 1;
+}
+
+.my-modal-close:hover {
+  background: rgba(255, 255, 255, 0.32);
+}
+
+.my-modal-body {
+  padding: 20px;
+}
+
+.my-modal-user-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 14px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.my-modal-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 2px solid #cbd5e1;
+  background: #f2f4f8;
+  flex-shrink: 0;
+}
+
+.my-modal-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 4px;
+}
+
+.my-modal-job {
+  font-size: 13px;
+  font-weight: 600;
+  color: #22b35e;
+}
+
+.my-modal-list {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.my-modal-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.my-modal-row span {
+  color: #64748b;
+  font-weight: 500;
+}
+
+.my-modal-row strong {
+  color: #1e293b;
+  font-weight: 600;
+  text-align: right;
+}
+
+.my-modal-btns {
+  margin-top: 18px;
+  display: flex;
+  gap: 10px;
+}
+
+.my-btn-add {
+  flex: 1;
+  background: #22b35e;
+  color: #ffffff;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.my-btn-add:hover {
+  background: #1b964e;
+}
+
+.my-btn-delete {
+  flex: 1;
+  background: #ff2d2d;
+  color: #ffffff;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.my-btn-delete:hover {
+  background: #dc2121;
+}
